@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "shinydirt",
+  "version": "${version}",
+  "name": "Shiny Dirt",
+  "description": "Bloco especial de terra que deixa seu Pokemon Shiny ao clicar nele.",
+  "authors": [
+    "Voce"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.exemplo.shinydirt.ShinyDirtMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.6.0"
+  }
+}
